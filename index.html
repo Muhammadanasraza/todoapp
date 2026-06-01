@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div>
+        <h1>Todo App</h1>
+        <p>Manage your daily tasks professionally</p>
+      </div>
+
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </header>
+
+    <form id="todoForm" class="todo-form">
+      <input 
+        type="text" 
+        id="todoInput" 
+        placeholder="Enter your task..." 
+        required 
+      />
+      <button type="submit">Add Task</button>
+    </form>
+
+    <div class="counters">
+      <div class="counter pending">
+        Pending: <span id="pendingCount">0</span>
+      </div>
+      <div class="counter completed">
+        Completed: <span id="completedCount">0</span>
+      </div>
+    </div>
+
+    <ul id="todoList" class="todo-list"></ul>
+
+    <p id="emptyMessage" class="empty-message">No tasks added yet.</p>
+  </div>
+
+  <!-- Edit Modal -->
+  <div id="editModal" class="modal">
+    <div class="modal-content">
+      <h2>Edit Task</h2>
+      <input type="text" id="editInput" />
+      <div class="modal-actions">
+        <button id="cancelEdit" class="cancel-btn">Cancel</button>
+        <button id="saveEdit" class="save-btn">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
